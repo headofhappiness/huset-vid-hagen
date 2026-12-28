@@ -29,6 +29,12 @@ h1{font-size:clamp(44px,7vw,92px);line-height:1;letter-spacing:-.03em;font-weigh
 .trio img{height:100%;aspect-ratio:auto;object-fit:cover}
 .trio figure{height:clamp(220px,31vw,500px);overflow:hidden}
 .trio figure:last-child img{object-position:26% 50%}
+.matt a{display:block}.matt .delar{display:none}
+.matt .om{margin:18px 0 0;font-size:clamp(16px,1.2vw,19px);color:#d5dec8}
+.forv{margin:clamp(30px,4vw,56px) 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 clamp(24px,4vw,64px)}
+.forv h2{grid-column:1/-1;margin:0 0 12px;font-size:clamp(25px,2.4vw,36px);line-height:1.2;letter-spacing:-.015em;font-weight:600;color:#f8ebb0}
+.forv dl{display:contents}.forv dl div{padding:12px 0;border-top:1px solid #4a6652}
+.forv dt{font-weight:600}.forv dd{margin:0;color:#d5dec8}
 footer{padding:clamp(40px,6vw,80px) 24px;text-align:center;font-size:16px;color:#d5dec8}
 @media(max-width:700px){
 .hero{text-align:left}.hero h1,.hero p{padding:0 20px;margin-left:0}
@@ -36,6 +42,7 @@ footer{padding:clamp(40px,6vw,80px) 24px;text-align:center;font-size:16px;color:
 .tall img{height:105vw;object-fit:cover;object-position:62% 50%}
 .trio{grid-template-columns:1fr}.trio figure{height:auto}.trio img{height:auto}.trio figure:nth-child(2) img{height:72vw;object-position:50% 62%}
 }
+@media(max-width:700px){.matt .hel{display:none}.matt .delar{display:grid;gap:8px}.matt .om,.forv{margin-left:20px;margin-right:20px}}
 </style>
 </head>
 <body>
@@ -61,6 +68,26 @@ footer{padding:clamp(40px,6vw,80px) 24px;text-align:center;font-size:16px;color:
 </div></div>
 <div class="say"><p>Allt man behöver, på ett enda plan.</p></div>
 <div class="wide"><figure><img loading="lazy" src="modell-ny.webp" width="1774" height="887" alt="Hela huset sett uppifrån utan tak"></figure></div>
+<div class="say"><p>Så stort är allt.</p></div>
+<div class="wide matt">
+<figure class="hel"><a href="matt.webp"><img loading="lazy" src="matt.webp" width="2618" height="1540" alt="Huset uppifrån med mått. Utvändigt 8,69 gånger 3,45 meter och en altan på 1,80 meter. Bad 1,40 gånger 2,00 meter, sovrum 2,49 gånger 3,01 meter, allrum och kök 4,15 gånger 3,01 meter. Säng 180 gånger 200, bäddsoffa 200 gånger 97 och klaffbord 110 gånger 65 centimeter."></a></figure>
+<div class="delar">
+<img loading="lazy" src="matt-bad.webp" width="737" height="880" alt="Badrummet med mått: 1,40 gånger 2,00 meter. Dusch 75 gånger 85, handfat 36 gånger 22, tvättmaskin 64 gånger 60 och linneskåp 75 gånger 55 centimeter.">
+<img loading="lazy" src="matt-sovrum.webp" width="660" height="880" alt="Sovrummet med mått: 2,49 gånger 3,01 meter. Säng 180 gånger 200 centimeter, 65 centimeter fritt vid sidan och 98 framför.">
+<img loading="lazy" src="matt-allrum.webp" width="1056" height="880" alt="Allrum och kök med mått: 4,15 gånger 3,01 meter. Bäddsoffa 200 gånger 97, klaffbord 110 gånger 65, kök 240 gånger 60 och två garderober på 50 gånger 51 centimeter.">
+</div>
+<p class="om">Mått i centimeter om inget annat står. Huset är 8,69 × 3,45 meter utvändigt och altanen 1,80 meter djup.</p>
+<div class="forv"><h2>Förvaring</h2><dl>
+<div><dt>Två garderober vid dörren</dt><dd>50 × 51 cm styck</dd></div>
+<div><dt>Linneskåp</dt><dd>75 brett, 55 djupt</dd></div>
+<div><dt>Överskåp ovanför sängen</dt><dd>ungefär 246 brett, 32 djupt</dd></div>
+<div><dt>Två lådor under sängen</dt><dd>ungefär 44 breda</dd></div>
+<div><dt>Bokhylla över soffan</dt><dd>ungefär 188 bred, 20 djup</dd></div>
+<div><dt>Lådor i köket</dt><dd>tre skåp, 60 breda och 60 djupa</dd></div>
+<div><dt>Överskåp i köket</dt><dd>fyra skåp, 60 breda och ungefär 90 höga (syns inte i bilden)</dd></div>
+<div><dt>Skåp ovanför tvättmaskinen</dt><dd>ungefär 64 brett och 95 högt (syns inte i bilden)</dd></div>
+</dl></div>
+</div>
 <div class="say"><p>Och hemifrån ser man mest trädgård.</p></div>
 <figure><img loading="lazy" src="balkong-gras.webp" width="1448" height="1086" alt="Trädgården från balkongen, med det lilla huset halvt dolt av kaprifol under tallen"></figure>
 </main>
